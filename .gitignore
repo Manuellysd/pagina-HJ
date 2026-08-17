@@ -1,0 +1,10 @@
+# DsCode runtime state (local — contém logs/estado, não deve ir pro repo)
+.dscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
